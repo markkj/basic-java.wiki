@@ -1,9 +1,9 @@
 Welcome to the basic-java wiki!
 
-### Code Smell
+# Code Smell
 
 ## Primitive Obsession 
 **ปัญหาของการใช้ primitive แทนทุกสิ่งบนโลก**
-# สัญญาณ และ อาการของ Primitive Obession
+ ### สัญญาณ และ อาการของ Primitive Obession
 
 
