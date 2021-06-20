@@ -4,6 +4,11 @@ Welcome to the basic-java wiki!
 
 ## Primitive Obsession 
 **ปัญหาของการใช้ primitive แทนทุกสิ่งบนโลก**
- ### สัญญาณ และ อาการของ Primitive Obession
-
+**Primitive คือ ตัวแปรดังเดิมที่ภาษาโปรแกรมต่างนั้นมีให้ เช่น char, int, **
+### สัญญาณ และ อาการของ Primitive Obsession
+* การใช้ primitive แทนออปเจกต์เล็กๆ สำหรับบางงาน เช่น สกุลเงิน (Ex. String money = "$" + amount;)
+* การใช้ค่าคงต่าง ๆ แทนส่วนของข้อมูลในโค้ดเช่น AUTH_USER_ADMIN = 1
+* การใช้อาร์เรย์เก็บข้อมูลต่าง ๆ เช่นการเก็บข้อมูลของบุคคลโดยเก็บไว้ในอาร์เรย์
+`String[] person = int[]`
+  
 
