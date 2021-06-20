@@ -22,3 +22,7 @@ Welcome to the basic-java wiki!
 > Person person = new Person() 
 > person.setFirstName("First Name")
 > person.setLastName("Last Name")
+
+***
+# Reference 
+> https://sourcemaking.com/refactoring/smells/primitive-obsession
